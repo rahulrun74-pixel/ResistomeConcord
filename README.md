@@ -1,5 +1,11 @@
 # ResistomeConcord
 
+## Status and scope
+
+This repository describes a proposed comparison. The workflow below is a plan. It does not report benchmark results.
+
+For a simple illustration, two reports containing labels {X, Y} and {Y, Z} share only Y. Agreement describes overlap between reports. It cannot establish accuracy without independent reference evidence.
+
 ## Cross-Tool and Cross-Database Discordance in Metagenomic AMR Gene Detection
 
 A reproducible bioinformatics project using Nextflow DSL2 to investigate
